@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "BreatheWise AI",
+    "slug": "breathewise-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "android",
+      "web"
+    ],
+    "android": {
+      "package": "org.breathewise.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
+

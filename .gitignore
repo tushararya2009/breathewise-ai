@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+web-build/
+apps/api/.env
+apps/mobile/.env
+.env
+.env.*
+!.env.example
+npm-debug.log*
+

@@ -1,0 +1,20 @@
+{
+  "name": "breathewise-ai",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/mobile"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "npm run start --workspace=@breathewise/mobile",
+    "web": "npm run web --workspace=@breathewise/mobile",
+    "android": "npm run android --workspace=@breathewise/mobile",
+    "export:web": "npm run export:web --workspace=@breathewise/mobile",
+    "api": "node --env-file-if-exists=apps/api/.env apps/api/server.mjs",
+    "api:watch": "node --watch --env-file-if-exists=apps/api/.env apps/api/server.mjs"
+  }
+}
+
